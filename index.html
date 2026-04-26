@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architectural Digital Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="custom-cursor" id="cursor"></div>
+
+    <main class="canvas">
+        <section class="hero-section grid-container">
+            <div class="hero-content">
+                <p class="pre-title">ARCHITECTURAL ARCHIVE // VOL I</p>
+                <h1 class="primary-heading"><em>Structural Integrity</em></h1>
+            </div>
+        </section>
+
+        <section class="manifesto-section grid-container">
+            <div class="manifesto-content">
+                <div class="manifesto-line"></div>
+                <p class="manifesto-text">A deliberate curation of mass and void. These structures leverage insulated concrete forms and precision-cut granite foundations to achieve thermal efficiency and permanence, reflecting an architecture of uncompromising resilience.</p>
+            </div>
+        </section>
+
+        <section class="gallery-section grid-container">
+            <img src="images/asset-1-exterior.png" alt="Exterior Establishing Shot" class="gallery-img asset-1">
+            <img src="images/asset-2-living.png" alt="Living Room Interior" class="gallery-img asset-2">
+            <img src="images/asset-3-kitchen.png" alt="Kitchen Functional Core" class="gallery-img asset-3">
+            <img src="images/asset-4-bedroom.png" alt="Bedroom Intimate Space" class="gallery-img asset-4">
+        </section>
+    </main>
+
+        <footer class="colophon-section grid-container">
+        <span class="copyright">&copy; 2026 CLARKE SOLUTIONS (PTY) LTD</span>
+        <span class="date">APRIL 2026</span>
+    </footer>
+
+    <script>
+        // Custom Cursor Tracking [cite: 10, 111]
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+        });
+    </script>
+</body>
+</html>
